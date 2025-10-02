@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesCreateAccount.css">
+    <title>Créer un Compte</title>
+</head>
+<body>
+    <div class="login-box">
+        <button class="close-button" onclick="window.location.href='index.html'">✖</button>
+        <h2>Créer un compte</h2>
+        
+        <div class="field-container name-container">
+            <div class="user-box">
+                <input type="text" name="first_name" required="">
+                <label>Nom</label>
+            </div>
+            <div class="separator">|</div> <!--- barre de séparation!--->
+            <div class="user-box">
+                <input type="text" name="last_name" required="">
+                <label>Prénom</label>
+            </div>
+        </div>
+        
+        <div class="field-container">
+            <div class="user-box">
+                <input type="email" name="email" required="">
+                <label>Email</label>
+            </div>
+        </div>
+        
+        <div class="field-container">
+            <div class="user-box">
+                <input type="text" name="username" required="">
+                <label>Identifiant</label>
+            </div>
+        </div>
+
+        <div class="field-container password-container">
+            <div class="user-box">
+                <input type="password" name="password" required="">
+                <label>Mot de passe</label>
+            </div>
+            <div class="separator">|</div> <!--- barre de séparation!--->
+            <div class="user-box">
+                <input type="password" name="confirm_password" required="">
+                <label>Confirmation mot de passe</label>
+            </div>
+        </div>
+        
+        <a href="index.html" class="login-button">Créer le compte</a>
+        <div class="create">
+            <p>Déjà un compte? <a href="indexLogin.html">Connectez-vous</a></p>
+        </div>
+    </div>
+</body>
+</html>

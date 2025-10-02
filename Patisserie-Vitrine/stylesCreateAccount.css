@@ -1,0 +1,160 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://img.freepik.com/photos-premium/fond-patisserie-elegant-du-beurre-confiture-croissants_818261-60780.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* box de création de compte */
+.login-box {
+  width: 450px; 
+  padding: 40px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+}
+
+.login-box h2 {
+  margin: 0 0 30px;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  text-decoration: underline;
+}
+
+/* pour un espacement pareil entre les input */
+.field-container {
+  margin-bottom: 50px; 
+}
+
+.name-container,
+.password-container {
+  display: flex; /* aligner les champs */
+  align-items: center; /* Alignement des champs  vertical */
+}
+
+.user-box {
+  position: relative;
+  flex: 1; /* Prendre la même largeur pour chaque champ */
+}
+
+.user-box input {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-bottom: 1px solid #fff;
+  outline: none;
+  background: transparent;
+}
+
+.user-box label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+/* Largeur élargie pour la boîte de création de compte */
+.user-box input:focus ~ label,
+.user-box input:valid ~ label {
+  top: -20px;
+  left: 0;
+  color: #0f9aa1;
+  font-size: 12px;
+}
+
+/* les petites barre de séparation*/
+.separator {
+  display: inline-block; /* Afficher en ligne avec les inputs */
+  width: 30px; 
+  text-align: center; 
+  font-size: 24px; 
+  color: #fff; 
+  margin: 0 10px; /* Espacement autour de la barre  */
+}
+
+.create {
+  text-align: center;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.create a {
+  color: #0f9aa1;
+  text-decoration: none;
+  transition: text-decoration 0.3s;
+  position: relative; 
+}
+
+.create a:hover {
+  color: #28b4bb;
+}
+
+.create a::after {
+  content: '';
+  position: absolute;
+  left: 50%; 
+  bottom: -2px; 
+  height: 2px; 
+  width: 0; 
+  background: #0f9aa1; 
+  transition: width 0.5s ease, left 0.5s ease; /* Animation de soulignement*/
+}
+
+.create a:hover::after {
+  width: 100%; 
+  left: 0; 
+}
+
+/* animation bouton de fermeture */
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px; 
+  color: #fff; 
+  cursor: pointer; /* pour changer l'allure de la souris */
+  background: none; 
+  border: none; 
+  outline: none; 
+  transition: color 0.3s; /* Animation pour changement de couleur */
+}
+
+.close-button:hover {
+  color: red; /* Couleur de la croix au survol */
+}
+
+.login-button {
+  background: #0f9aa1;
+  border: none;
+  padding: 10px 4px;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 20px auto;
+  position: relative; 
+  transition: background 0.3s ease, transform 0.3s ease; /* Animation pour changement de couleur et de taille */
+  text-decoration: none; 
+}
+
+.login-button:hover {
+  background: #28b4bb; 
+  transform: scale(1.05); /* Élargir légèrement le bouton */
+}

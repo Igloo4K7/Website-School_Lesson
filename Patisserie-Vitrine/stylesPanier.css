@@ -1,0 +1,160 @@
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-image: url('https://www.wonderbox.fr/blog/wp-content/uploads/sites/4/2023/08/macarons-couleurs.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* boite principale */
+.container {
+  display: flex;
+  flex-direction: column; 
+  background-color: rgba(255, 255, 255, 0.95); 
+  border-radius: 15px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  max-width: 900px;
+  width: 100%;
+  padding: 20px; 
+  text-align: center; 
+}
+
+
+
+
+.container {
+  display: flex;
+  flex-direction: row; /* alignement en ligne du panier et récapitulatif */
+}
+
+/* panier */
+.panier {
+  width: 50%; 
+  padding: 20px; 
+}
+
+.cart-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-cart-icon {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.continue-shopping {
+  background-color: #ff6f61; 
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.continue-shopping:hover {
+  background-color: #ff4f39; 
+  transform: scale(1.05); 
+}
+
+/*  récapitulatif */
+.recapitulatif {
+  width: 50%; 
+  padding: 20px; 
+}
+
+.details p {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.details strong {
+  color: #333; 
+  font-size: 22px;
+  
+}
+
+.panier .cart-content p{
+  text-decoration: underline;
+}
+
+.checkout-button {
+  background-color: #a77dff; 
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.checkout-button:hover {
+  background-color: #8f66e2; 
+  transform: scale(1.05);
+}
+
+/* Barre de séparation */
+.separator {
+  width: 4px; 
+  height: auto; 
+  background: linear-gradient(to bottom, #ff6f61, #a77dff); /* Dégrader de couleurs vertical */
+  margin: 0 20px; 
+}
+
+
+h2 {
+  color: #4e4e4e; 
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+      flex-direction: column; /* Empiler le panier et récapitulatif */
+      width: 90%;
+      align-items: center; 
+  }
+
+  .box {
+      flex-direction: column; 
+      width: 100%; 
+  }
+
+  .panier, .recapitulatif {
+      width: 100%; 
+      transform: scale(1); /* pour pas réduire la taille */
+      margin: 0; /* Supprimer la marge pour un meilleur espacement */
+  }
+
+  .separator {
+      width: 100%; 
+      height: 4px; 
+      background: linear-gradient(to right, #ff6f61, #a77dff); /* Dégrader de couleurs horizontal */
+      margin: 20px 0;
+      display: block; /* pour qu'elle soit visible */
+  }
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+		<link rel="stylesheet" type="text/css" href="styles.css">
+		<meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<title>La fabrique gourmande</title>
+	</head>
+    <body>
+        <section class="back">
+            <div id="index" class="fond">
+                <header>
+                    <!--Bar de Navigation-->
+                    <div class="nav">
+                        <div class="logo">
+                            <a href="#">La Fabrique Gourmande</a>
+                        </div>
+                        
+                        <ul class="links">
+                            <li><a href="#index">Accueil</a></li>
+                            <li><a href="#patisseries">Patisseries</a></li>
+                            <li><a href="#about">A propos</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                        <div class=" buttons">
+                            <a href="indexPanier.html" class="action-button pannier">Panier</a>
+                            <a href="indexLogin.html" class="action-button connexion">Se connecter</a>
+
+                        </div>
+                    </div>
+                    <!--Burger Menu-->
+                    <div class="burger-button">
+                    <input type="checkbox" id="burger-checkbox" class="input-burger-checkbox"/>
+                    <label for="burger-checkbox" class="burger-button">☰</label>
+                    
+                    <nav class="burger-menu">
+                        <ul class="links">
+                            <li><a href="#index">Accueil</a></li>
+                            <li><a href="#patisseries">Patisseries</a></li>
+                            <li><a href="#about">A propos</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                        <div class="divider"></div>
+                        <div class=" buttons-burger-menu">
+                            <a href="indexPanier.html" class="action-button pannier">Panier</a>
+                            <a href="indexLogin.html" class="action-button connexion">Se connecter</a>
+                        </div>
+                    </nav>
+                    </div>
+                </header>
+                <!--page d'acceuil-->
+                <div class="welcom">
+                        <h2>Bienvenue à La Fabrique Gourmande !</h2>
+                        <p>Plongez dans un monde de douceurs où chaque pâtisserie, confectionnée avec passion, allie tradition et créativité. Que ce soit pour un moment spécial ou simplement accompagner votre café, nos créations artisanales, préparées avec des ingrédients frais, sauront émerveiller vos papilles.Laissez-vous tenter par un instant de bonheur sucré !</p>
+                        <div class="buttons">
+                            <a href="#patisseries" class="action-button decouvrir">Découvrir</a>
+                        </div>
+                </div>
+            </div>
+        </section>
+        <!--Articles-->
+        <div class="boutique">
+            <div class="divider-containers">
+                <div class="dividers"></div>
+                <h2 id="patisseries" class="title">Nos Produits</h2>
+                <div class="dividers"></div>
+            </div>
+            <section class="items">
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/11345214/pexels-photo-11345214.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Macaron</h4>
+                    <h4>5€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/1343505/pexels-photo-1343505.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Muffin</h4>
+                    <h4>7€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/867452/pexels-photo-867452.jpeg?auto=compress&cs=tinysrgb&w=600">
+                    <h4>Donut Aux Vermicelles Blanc Et Rose</h4>
+                    <h4>6€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/1204883/pexels-photo-1204883.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Pain Perdu</h4>
+                    <h4>23€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/20701097/pexels-photo-20701097/free-photo-of-nourriture.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Tartelette aux Fraises</h4>
+                    <h4>8€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/25189327/pexels-photo-25189327/free-photo-of-cup-cake-d-ete-a-la-mangue-8.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Cupcake Mangue</h4>
+                    <h4>8€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/18281668/pexels-photo-18281668/free-photo-of-nature-morte-cakes-gateaux-vue-de-haut.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Café Gourmand</h4>
+                    <h4>60€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/16402082/pexels-photo-16402082/free-photo-of-nourriture-aliments-sucre-dessert.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Paris-Brest</h4>
+                    <h4>100€</h4>
+                    <button>Acheter</button>
+                </div>
+                <div class="item">
+                    <img src="https://images.pexels.com/photos/3776531/pexels-photo-3776531.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                    <h4>Muffin Chocolat</h4>
+                    <h4>10€</h4>
+                    <button>Acheter</button>
+                </div>
+            </section>
+        </div>
+        <!--A propos-->
+        <section id="about" class="a-propos">
+            <div class="divider-containers">
+                <div class="dividers"></div>
+                <h2 class="title">A Propos</h2>
+                <div class="dividers"></div>
+            </div>
+            <div class="propos1">
+                <img class="propos" src="https://images.pexels.com/photos/5964562/pexels-photo-5964562.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                <div class="text-box">
+                    <h2>Nos patisseries</h2>
+                    <p>La Fabrique Gourmande est une pâtisserie artisanale dédiée à l'élaboration de délices sucrés faits maison, où chaque création est conçue avec passion et savoir-faire. Spécialisée dans des gâteaux, tartes et viennoiseries, notre entreprise utilise des ingrédients frais et de qualité, sélectionnés avec soin pour offrir des saveurs authentiques et des textures irrésistibles.</p>
+                </div>
+            </div>
+            <div class="propos1">
+                <img class="propos2" src="https://images.pexels.com/photos/6161672/pexels-photo-6161672.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+                <div class="text-box">
+                    <h2>Notre boutique</h2>
+                    <p>Dans notre boutique, vous trouverez des créations faites maison, préparées avec des ingrédients frais et de qualité. Que ce soit pour un anniversaire, un goûter entre amis ou simplement pour vous faire plaisir, nos délices sucrés sauront ravir vos papilles.
+                        Venez nous rendre visite et laissez-vous tenter par nos gourmandises, pour un instant de bonheur à chaque bouchée !</p>
+                </div>
+            </div>
+
+        </section>
+        <!--Contact-->
+        <section id="contact" class="nous-contacter">
+            <div class="divider-containers">
+                <div class="dividers"></div>
+                <h2 class="title">Nous Contacter</h2>
+                <div class="dividers"></div>
+            </div>
+            <div id="contact-us">
+                <h2>Nous Contacter</h2>
+                <p>Vous avez une question ou souhaitez obtenir plus d'informations ? Notre équipe est là pour vous aider !</p>
+                <div class="contact-info">
+                  <h3>Adresse :</h3>
+                  <p>La Fabrique Gourmande, 12 Rue des Délices, 75001 Paris, France</p>
+                  <h3>Téléphone :</h3>
+                  <p>+33 1 23 45 67 89</p>
+                  <h3>Email :</h3>
+                  <p>contact@fabriquegourmande.com</p>
+                </div>
+                <div class="opening-hours">
+                  <h3>Horaires d'ouverture :</h3>
+                  <ul>
+                    <li>Du Lundi au Vendredi : 9h00 - 18h00</li>
+                    <li>Samedi : 10h00 - 17h00</li>
+                    <li>Fermé le Dimanche</li>
+                  </ul>
+                </div>
+                <div class="social-media">
+                  <h3>Réseaux sociaux :</h3>
+                  <p>Suivez-nous sur nos réseaux pour ne manquer aucune nouveauté :</p>
+                  <ul>
+                    <li><a href="https://facebook.com/fabriquegourmande"><img src="facebook.png"></a></li>
+                    <li><a href="https://instagram.com/fabriquegourmande"><img src="insta.png"></a></li>
+                    <li><a href="https://twitter.com/fabriquegourmand"><img src="x.png"></a></li>
+                  </ul>
+                </div>
+                <p>Nous nous efforçons de répondre à toutes vos demandes sous 24 heures. Merci de votre confiance et à très bientôt !</p>
+              </div>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://img.freepik.com/photos-premium/fond-patisserie-elegant-du-beurre-confiture-croissants_818261-60780.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* box login */
+.login-box {
+  width: 400px; 
+  padding: 40px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+}
+
+.login-box h2 {
+  margin: 0 0 30px;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  position: relative; /* Pour positionner la croix */
+  text-decoration: underline;
+}
+
+/* croix pour quitter la page*/
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px; /* Taille de la croix */
+  color: #fff; /* Couleur de la croix */
+  cursor: pointer; /* Curseur pointer pour le clic */
+  background: none; /* Pas de fond */
+  border: none; /* Pas de bordure */
+  outline: none; /* Pas de contour */
+  transition: color 0.3s; /* Animation pour changement de couleur */
+}
+
+.close-button:hover{
+  color: red;
+}
+
+.login-box .user-box {
+  position: relative;
+}
+
+.login-box .user-box input {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 30px;
+  border: none;
+  border-bottom: 1px solid #fff;
+  outline: none;
+  background: transparent;
+}
+
+.login-box .user-box label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+/* permet la reduction de la taille du texte lors du remplissage*/
+.login-box .user-box input:focus ~ label,
+.login-box .user-box input:valid ~ label {
+  top: -20px;
+  left: 0;
+  color: #0f9aa1;
+  font-size: 12px;
+}
+
+.checkbox-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.checkbox-container label {
+  flex-grow: 1;
+}
+
+.checkbox-container .forgot-password {
+  margin-left: auto;
+  color: #0f9aa1;
+  text-decoration: none;
+  font-size: 15px;
+  position: relative;
+}
+/* annimation de soulignement de texte */
+.checkbox-container .forgot-password::after {
+  content: '';
+  position: absolute;
+  left: 50%; 
+  bottom: -2px; 
+  height: 2px; 
+  width: 0; 
+  background: #0f9aa1; 
+  transition: width 0.5s ease, left 0.5s ease; 
+}
+
+.checkbox-container .forgot-password:hover::after {
+  width: 100%; 
+  left: 0; 
+}
+
+.remember-me {
+  color: #0f9aa1; 
+  font-size: 16px; 
+}
+
+.login-button {
+  background: #0f9aa1; 
+  border: none;
+  padding: 10px 4px;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 20px auto;
+  position: relative; 
+  transition: background 0.3s ease, transform 0.3s ease; /* Animation pour changement de couleur et de taille */
+  text-decoration: none; 
+}
+
+.login-button:hover {
+  background: #28b4bb; 
+  transform: scale(1.05); /* Élargir légèrement le bouton */
+}
+
+/* texte pas de compte*/
+.no-compte {
+  text-align: center;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.no-compte a {
+  color: #0f9aa1;
+  text-decoration: none; 
+  transition: text-decoration 0.3s; 
+  position: relative; 
+}
+
+.no-compte a:hover {
+  color: #28b4bb; 
+}
+
+/* annimation de soulignement de pas de compte*/
+.no-compte a::after {
+  content: '';
+  position: absolute;
+  left: 50%; 
+  bottom: -2px; 
+  height: 2px; 
+  width: 0; 
+  background: #0f9aa1; 
+  transition: width 0.5s ease, left 0.5s ease; 
+}
+
+.no-compte a:hover::after {
+  width: 100%; 
+  left: 0; 
+}

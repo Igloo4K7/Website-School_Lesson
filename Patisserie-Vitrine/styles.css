@@ -1,0 +1,435 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", system-ui; /*system-ui si la police Poppins n'est pas disponible*/
+}
+
+.fond{
+    height: 100vh;
+    background-image: url('https://images.pexels.com/photos/18613267/pexels-photo-18613267/free-photo-of-chocolat-gateau-cake-fruit.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: top center;
+    background-attachment: fixed;
+    top:0;
+    position: absolute;
+
+
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color : #fff;
+    font-size : 1 rem;
+}
+
+a:hover {
+    color :#c72c48;
+}
+
+header{
+    position: fixed; /*pour fixer la nav bar en haut de l'écran*/
+    top: 0;
+    left: 0;
+    right: 0;
+    padding : 0 2rem;
+    background-color: rgba(0,0,0,0.300);
+    
+}
+
+.nav{
+    width: 100%;
+    max-width: 1200px;
+    height: 60px ;
+    margin: 0 auto;
+    display: flex ;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav .logo a{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav .links {
+    display: flex;
+    gap : 2rem;
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.action-button{     /*pannier et se connecter*/
+    background-color:aliceblue;
+    color:black;
+    border : 1px solid aliceblue;
+    padding : 0.5rem 1.2rem ;
+    border-radius : 5px ;
+    outline: none;
+    font-size : 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.action-button:hover{
+    color:aliceblue;
+    border : 1px solid aliceblue;
+}
+
+.pannier{
+    background-color: transparent;
+    color:#fff;
+    border : 1px #fff;
+}
+
+.pannier:hover{
+    background-color: aliceblue;
+    color :black;
+}
+
+.connexion:hover{
+    background-color:transparent;
+    color :aliceblue;
+}
+/* -------BURGER MENU---------*/
+
+.burger-menu{
+    display:none;  /*pas affiché de base*/
+    height: 300px;
+    position: absolute;
+    right: 2rem;
+    top: 60px;
+    width: 200px;
+    background: rgba(0,0,0,0.2);
+    backdrop-filter: blur(15px); /*floute l'arriere plan dans un rayon de 5px*/
+    border-radius: 10px; 
+    overflow: hidden; /*masque le contenu qui dépasse*/
+}
+
+.burger-menu li{
+    padding: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.divider {
+    height: 1px;
+    background-color: #fff;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem ;
+}
+
+.burger-menu .action-button {
+    width : 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.buttons-burger-menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+
+}
+.burger-button{
+    display:none;
+    position: absolute ;
+    top:10px;
+    right:10px;
+    color :#fff;
+    
+
+}
+.input-burger-checkbox{
+    visibility: hidden; /*invisible*/
+}
+
+#burger-checkbox:checked ~ .burger-menu { /*si la checkbox est activé, burger-menu est affiché*/
+    display: block; 
+}
+/* --------ACCEUIL----------*/
+
+.welcom {                           /*cadre blanc*/
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 250px;
+    margin-left: 25%;
+    margin-right: 25%;
+    border: 2px solid #fff; 
+    padding: 20px;
+    background-color: transparent;
+    color: #fff;
+
+}
+.welcom h2 {
+    background-color: transparent;
+    padding: 20px;
+    text-align: center;
+}
+
+.welcom p{
+    background-color: transparent;
+    padding: 20px;
+    text-align: center;        
+}
+.decouvrir{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.decouvrir:hover{
+    background-color:transparent;
+    color :aliceblue;
+}
+/* ---------PRODUITS--------*/
+
+.boutique{
+    padding-top: 100vh;
+}
+
+.divider-containers {
+    display: flex;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+.dividers {
+    flex: 1;
+    height: 2px;
+    background-color: black;
+    margin: 0 10px;
+}
+
+.title {
+    font-size: 2rem; 
+    font-weight: bold;
+    color:black;
+}
+
+.items{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);      /*grille de 3 articles par ligne*/
+    padding : 30px 20px;
+    grid-column-gap: 20px ;
+    grid-row-gap: 30px ;
+}
+
+.item img{
+    width: 100%;
+    height: 300px ;
+    object-fit: cover;
+    cursor : pointer;
+    transition: 0.2s ease;
+}
+
+.item img:hover{
+    transform: scale(1.04);  
+}
+
+.item h4 {
+    padding:5px;
+    text-align: center;
+
+}
+
+.item button{
+    padding: 5px 30px;
+    border: none;
+    outline: none;
+    background-color: rgb(236, 236, 211);
+    color: black;
+    cursor:pointer;
+    border-radius: 4px;
+    font-size: 20px;
+    display: block;
+    margin : 0 auto;
+}
+
+.item button:hover{
+    transform : scale(1.08);
+}
+
+/* --------A PROPOS-----------*/
+
+.a-propos{
+    background-color: bisque;
+    height: 700px;
+}
+
+.propos{
+    max-width: 320px;
+    float: left;
+    border: 3px solid #fff;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+.propos2{
+    max-width: 320px;
+    float: right;
+    border: 3px solid #fff;
+    border-radius: 10px;
+    margin-right: 15px;
+    margin-left:15px ;
+}
+
+.propos1{
+    margin: 100px auto;
+    width : 70%;
+}
+
+.text-box{
+    color:black;
+
+}
+
+.text-box h2 {
+    font-size: 42px;
+}
+
+.text-box p {
+    font-size: 16px;
+}
+
+/*---------CONTACTER-------*/
+
+#contact-us {
+    max-width: 800px;
+    margin: 40px auto; /*40px en haut et en bas et auto droite et gauche*/
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /*0 décalage verticale et horizontal 10px de flou et noir opacité 0.1*/
+}
+  
+.contact-info, .opening-hours, .social-media {
+    margin-bottom: 20px;
+}
+  
+.contact-us h2, h3 {
+    margin-top: 0;
+}
+  
+.contact-us ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+  
+.contact-us ul li {
+    margin-bottom: 10px;
+}
+  
+.contact-us ul li a {
+    text-decoration: underline;
+    color:black;
+}
+  
+.contact-us ul li a:hover {
+    color: black;
+}
+  
+.social-media ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+  
+.social-media ul li {
+    margin-right: 20px;
+}
+  
+.social-media ul li a {
+    font-size: 18px;
+    color: #337ab7;
+}
+  
+.social-media ul li a:hover {
+    color: #23527c;
+}
+
+.mail{
+    color :black;
+}
+
+/* -------RESPONSIVE---------*/
+
+@media (max-width : 990px){
+    header{
+        background:none;
+        background-color: rgba(0,0,0,0.300);
+    }
+    .nav .links,
+    .nav .action-button{
+        display: none;
+    }
+    .burger-button{
+        display: block;
+    }
+    .items{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .welcom {
+        display : flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 100px;
+        margin-left: 10%;
+        margin-right: 10%;
+        border: 2px solid #fff; 
+        padding: 20px;
+        background-color: transparent;
+        color: #fff;
+    }
+
+    .a-propos{
+        background-color: bisque;
+        height: 1130px;
+    }
+
+}
+@media (max-width : 768px){
+    .items{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .welcom {
+        display : flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 100px;
+        margin-left: 10%;
+        margin-right: 10%;
+        border: 2px solid #fff; 
+        padding: 20px;
+        background-color: transparent;
+        color: #fff;
+    }
+    .a-propos{
+        background-color: bisque;
+        height: 1330px;
+    }   
+
+    
+}
